@@ -5,7 +5,17 @@
 AI chat agents that talk to new creators in their own language, answer their questions and walk them through applying to the agency, day and night. My team works from one inbox that I built to replace ManyChat. I designed, built and run all of it at Devign LLC.
 
 > [!NOTE]
-> This is a case study. The code is private because it is company work, so this page explains what the system does and what it changed for the business.
+> This is a case study. The code is private because it is company work, so this page explains what the system does and what it changed for the business. I am happy to walk through it on a call.
+
+### At a glance
+
+| | |
+|---|---|
+| **Problem** | Recruiting creators meant answering many chats a day, in many languages, fast. ManyChat + ChatGPT cost about $1,400 a month for only 2 regions. |
+| **What I built** | An AI chat agent per market, BetterChat (an in-house inbox that replaced ManyChat) and a set of quality checks. |
+| **Result** | 10+ markets, replies in about 1 to 2 minutes, AI bill down to about $50 a month (-96%). |
+| **My role** | Designed, built and run it end to end. |
+| **Stack** | LLMs (OpenAI, DeepSeek), Node.js, PHP, Python, MariaDB, WhatsApp Business API, Linux |
 
 <table align="center">
   <tr>
@@ -121,6 +131,14 @@ The saving helped make it possible to grow from 2 regions to more than 10.
 **Product:** replacing a paid SaaS tool with an in-house one, designing for a non-technical team, measuring cost and quality.
 **Operations:** Linux servers, monitoring and alerts, safe releases with tests and rollback.
 
+## Lessons learned
+
+- **Name the language in code, not only in the prompt.** A cheaper model once answered an Arabic-speaking creator in English. Now the reply language is set by code and checked before sending.
+- **Honest beats clever.** When a creator asks "Are you a bot?", the agent says yes and offers a person. Dodging the question cost more trust than it saved.
+- **Markets are not copies of each other.** Each agent is tuned by hand for its market instead of forcing one template on all of them.
+
 <p align="center">
   <sub>Built by <a href="https://www.linkedin.com/in/jad-habli/">Jad Habli</a> · <a href="https://github.com/JHabli20">More work</a></sub>
 </p>
+
+<p align="center"><sub>Independent work for TikTok LIVE agencies. Not affiliated with or endorsed by TikTok.</sub></p>
