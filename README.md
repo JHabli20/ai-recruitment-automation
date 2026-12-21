@@ -126,10 +126,10 @@ The saving helped make it possible to grow from 2 regions to more than 10.
 
 ## Skills this project shows
 
-**AI:** AI agents, multilingual chatbots, prompt and context engineering, LLM-as-a-judge evaluation, model cost optimisation, OpenAI and DeepSeek.
-**Automation:** end-to-end workflow automation, n8n, webhooks, WhatsApp Business API, browser automation, scheduled jobs.
-**Product:** replacing a paid SaaS tool with an in-house one, designing for a non-technical team, measuring cost and quality.
-**Operations:** Linux servers, monitoring and alerts, safe releases with tests and rollback.
+- **AI:** AI agents, multilingual chatbots, prompt and context engineering, LLM-as-a-judge evaluation, model cost optimisation, OpenAI and DeepSeek.
+- **Automation:** end-to-end workflow automation, n8n, webhooks, WhatsApp Business API, browser automation, scheduled jobs.
+- **Product:** replacing a paid SaaS tool with an in-house one, designing for a non-technical team, measuring cost and quality.
+- **Operations:** Linux servers, monitoring and alerts, safe releases with tests and rollback.
 
 ## Lessons learned
 
