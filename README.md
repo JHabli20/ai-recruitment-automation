@@ -27,7 +27,7 @@ AI chat agents that talk to new creators in their own language, answer their que
 </table>
 
 <p align="center">
-  <img src="assets/hero.webp" alt="Before: a tired team buried in messages. After: an AI agent sorts every chat and creators are happy." width="100%">
+  <img src="assets/hero.webp" alt="AI chat agents answer creators in Arabic, Turkish, Portuguese and Thai. Monthly AI bill from $1,400 to $50, 10+ markets." width="100%">
 </p>
 
 ## The business problem
