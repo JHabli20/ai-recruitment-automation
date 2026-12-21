@@ -5,7 +5,7 @@
 AI chat agents that talk to new creators in their own language, answer their questions and walk them through applying to the agency, day and night. My team works from one inbox that I built to replace ManyChat. I designed, built and run all of it at Devign LLC.
 
 > [!NOTE]
-> This is a case study. The code is private because it is company work, so this page explains what the system does and what it changed for the business. All screenshots use demo data.
+> This is a case study. The code is private because it is company work, so this page explains what the system does and what it changed for the business.
 
 <table align="center">
   <tr>
@@ -55,11 +55,6 @@ Three parts that work together:
 People only step in where a person is needed: a technical problem, an unusual question or a hot lead.
 
 ## BetterChat: the inbox that replaced ManyChat
-
-<p align="center">
-  <img src="assets/betterchat-inbox.webp" alt="BetterChat inbox with a chat in Arabic, an English translation under each message, and the creator's stage and notes" width="100%">
-</p>
-<p align="center"><sub>Recreated with demo data. Names and messages are made up.</sub></p>
 
 What the team gets:
 
